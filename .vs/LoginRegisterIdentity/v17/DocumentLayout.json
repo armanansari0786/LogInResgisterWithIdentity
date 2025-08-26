@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\migrations\\20250825103827_initload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\migrations\\20250825103827_initload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\areas\\identity\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\areas\\identity\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|c:\\dot net project\\loginregisteridentity\\loginregisteridentity\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B902A93-58EF-46CB-A0D5-D15AAA817499}|LoginRegisterIdentity\\LoginRegisterIdentity.csproj|solutionrelative:loginregisteridentity\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AQIAAKoAAAAAAAAAAADwv4MAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:27:37.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Program.cs",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Program.cs",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Program.cs",
+              "RelativeToolTip": "LoginRegisterIdentity\\Program.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAACIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T10:21:30.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AQIAACMAAAAAAAAAAAAiwDkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T10:15:30.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "LoginRegisterIdentity\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T10:18:22.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250825103827_initload.cs",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Migrations\\20250825103827_initload.cs",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Migrations\\20250825103827_initload.cs",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Migrations\\20250825103827_initload.cs",
+              "RelativeToolTip": "LoginRegisterIdentity\\Migrations\\20250825103827_initload.cs",
+              "ViewState": "AQIAAGcAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T10:38:27.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T10:15:45.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\appsettings.json",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\appsettings.json",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\appsettings.json",
+              "RelativeToolTip": "LoginRegisterIdentity\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAC8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T10:37:27.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "LoginRegisterIdentity\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T10:15:22.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "LoginRegisterIdentity\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T10:15:42.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "LoginRegisterIdentity\\ScaffoldingReadMe.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-25T10:11:00.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "LoginRegisterIdentity\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAowB8AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T10:15:19.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LoginRegisterIdentity\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\DOT NET PROJECT\\LoginRegisterIdentity\\LoginRegisterIdentity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LoginRegisterIdentity\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T10:19:04.761Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
